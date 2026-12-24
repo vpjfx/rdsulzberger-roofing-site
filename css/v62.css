@@ -1,0 +1,78 @@
+/* v62: trust palette, one type family, one eye-catching button.
+   Colors (tone62.css does the recoloring of every older rule):
+     Deep spruce   #0F2D31  dark sections, header text, headings
+     Spruce        #1B4A50  links and secondary buttons
+     Limestone     #EEF2F0  light section grounds
+     Rain slate    #C7D2CF  lines and borders
+     Prairie gold  #F2B01E  the one button that asks for the estimate (and nothing else large)
+   Type: Figtree only, 400 body, 650 labels, 800 headings. No italics, no all caps, no wide letter spacing. */
+
+:root, :root *{
+  --display:"Figtree","Helvetica Neue",Arial,sans-serif !important;
+  --text:"Figtree","Helvetica Neue",Arial,sans-serif !important;
+  --cta:#F2B01E !important; --cta-hover:#FFC23D !important; --on-cta:#0F2D31 !important;
+}
+body, button, input, select, textarea{font-family:"Figtree","Helvetica Neue",Arial,sans-serif}
+*, *::before, *::after{font-style:normal !important; text-transform:none !important}
+body *{letter-spacing:normal !important}
+h1, h2{letter-spacing:-.015em !important}
+h1, h2, h3{font-weight:800}
+
+/* ---- the one eye-catching button: gold, dark text, no arrow ---- */
+.btn--cta, a.btn--cta[href="#estimate"], #estimate-form button[type="submit"], #estimate-form .btn{
+  background:#F2B01E !important; color:#0F2D31 !important; border-color:#F2B01E !important; font-weight:800}
+.btn--cta:hover, a.btn--cta[href="#estimate"]:hover, #estimate-form button[type="submit"]:hover{background:#FFC23D !important}
+a.btn--cta[href="#estimate"]{box-shadow:0 6px 18px rgba(242,176,30,.35), inset 0 -3px 0 rgba(0,0,0,.12)}
+a.btn--cta[href="#estimate"]:hover{box-shadow:0 9px 22px rgba(242,176,30,.45), inset 0 -3px 0 rgba(0,0,0,.12)}
+a.btn--cta[href="#estimate"]::after{display:none !important}
+.btn--cta:focus-visible{outline:3px solid #0F2D31; outline-offset:3px; box-shadow:0 0 0 6px #fff}
+
+/* ---- fewer buttons: the header button and the hero button are enough until the gallery and the end ---- */
+#about .btn--cta, #svc-p-roof .btn--cta, #anatomy .btn--cta, #area a.btn--cta[href="#estimate"], .gal__t--cta{display:none !important}
+
+/* secondary actions become plain links (still 44 px tall to tap), so only the gold button looks like a button */
+.btn--ghost, #profiles .btn--cta, #viz-ask, .gal-cta .btn--ghost, .pv__ig{
+  background:transparent !important; border-color:transparent !important; box-shadow:none !important;
+  color:inherit !important; padding-left:.2rem !important; padding-right:.2rem !important; min-height:44px;
+  text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:4px; font-weight:700}
+#profiles .btn--cta::before, #profiles .btn--cta::after{display:none !important}
+#viz-ask{color:#1B4A50 !important}
+.gal-cta__btns{gap:.2rem !important}
+.gal-cta__btns .btn--ghost{justify-content:flex-start !important; width:auto !important}
+
+/* chat bubble: spruce, so gold stays only on the estimate button */
+.chat-open{background:#0F2D31 !important; color:#fff !important; border-color:#fff !important}
+.chat-open:hover{background:#1B4A50 !important}
+
+/* gold is only for the estimate button: headline, small labels and other buttons go back to calm colors */
+.hero h1 .hl{color:inherit !important}
+.btn--cta:not([href="#estimate"]):not(#estimate-form *){background:#1B4A50 !important; color:#fff !important; border-color:#1B4A50 !important}
+.btn--cta:not([href="#estimate"]):not(#estimate-form *):hover{background:#0F2D31 !important}
+#profiles .btn--cta{background:transparent !important; border-color:transparent !important; color:inherit !important}
+.gal__tag--before{background:rgba(80,92,92,.92) !important; box-shadow:none !important}
+.gal__tag--during{background:rgba(15,45,49,.92) !important; box-shadow:none !important}
+.gal__tag--after{background:#fff !important; color:#0F2D31 !important}
+.pv__k, .gal-cta .gal-cta__k, .pv__num, .pv__plus, .am3d__hint, #rr-best b, #rr-best{color:#A9D2CC !important}
+.am3d__btn{background:#0F2D31 !important; color:#fff !important}
+.am3d__btn[aria-pressed="true"]{background:#fff !important; color:#0F2D31 !important}
+.gal-cta{border-left-color:#5E9C97 !important}
+.partners, .partners--video{border-top-color:#5E9C97 !important}
+.pv__n, .pv__stats li::before{border-color:#5E9C97 !important; background-color:transparent}
+.pv__stats li::before{background:#5E9C97 !important}
+.about__facts li{border-top-color:#1B4A50 !important}
+.about__k::before{display:none !important}
+.site-header{box-shadow:0 3px 0 #1B4A50, 0 10px 22px -14px rgba(9,25,27,.55) !important}
+#proc-tabs .proc-play{box-shadow:inset 0 0 0 2px #1B4A50 !important}
+
+/* v63: more professional. A trust strip under the hero; the game and the second sign-up flow are hidden. */
+#game, #plan{display:none !important}
+.trust{background:transparent; border-bottom:1px solid #C7D2CF; margin-top:-.5rem}
+.trust__in{list-style:none; margin:0 auto; padding:1.15rem 1.25rem; width:min(76rem,100%); display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1rem 2rem}
+.trust__in li{display:flex; align-items:center; gap:.8rem; color:#0F2D31; font-size:1rem; line-height:1.3}
+.trust__in svg{flex:none; color:#1B4A50}
+.trust__in b{display:block; font-weight:800}
+@media (max-width:900px){.trust__in{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:420px){.trust__in{gap:.9rem 1rem; padding:1rem}.trust__in li{font-size:.95rem; gap:.6rem}.trust__in svg{width:24px;height:24px}}
+/* the strip already says these: no repeats in About */
+.about__k{display:none !important}
+.about__facts li:nth-child(n+3){display:none !important}

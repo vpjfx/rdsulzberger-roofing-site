@@ -1,0 +1,59 @@
+/* Town, county, insurance and roof-care pages. Loaded after pages.css. */
+.ar-skip{position:absolute;left:-9999px}
+.ar-skip:focus{left:1rem;top:1rem;z-index:9;background:#fff;color:var(--slate);padding:.6rem 1rem}
+.ar-call{color:#fff;font:700 1.05rem var(--display);text-decoration:none;border:2px solid #fff;border-radius:6px;padding:.45rem .9rem}
+.ar-crumbs{background:#fff;border-bottom:1px solid var(--line);font-size:.95rem}
+.ar-crumbs .in{width:min(46rem,100% - 2.5rem);margin:0 auto;padding:.55rem 0;color:var(--soft)}
+.ar-crumbs a{color:var(--soft)}
+.ar-main h1{font-size:clamp(2rem,6.5vw,2.9rem)}
+.ar-main h3{font:800 1.2rem/1.2 var(--display);color:var(--slate);margin:0 0 .4rem}
+.ar-btn{display:inline-block;background:#C8102E;color:#fff;font:700 1.08rem var(--display);text-decoration:none;padding:.85rem 1.5rem;border-radius:6px;border:0;cursor:pointer;margin:.2rem 1rem .6rem 0}
+.ar-btn:hover{background:#A50D26}
+.ar-btn:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.ar-link{font:700 1.05rem var(--display);white-space:nowrap}
+.ar-small{font-size:.95rem;color:var(--soft)}
+.ar-reach{font-weight:600}
+.ar-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(10rem,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:0 0 1.2rem}
+.ar-facts div{background:#fff;padding:.75rem 1rem}
+.ar-facts dt{font-size:.88rem;color:var(--soft)}
+.ar-facts dd{margin:0;font:700 1.05rem/1.35 var(--display);color:var(--slate)}
+.ar-svc{list-style:none;padding:0}
+.ar-svc li{background:#fff;border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:6px;padding:.7rem 1rem;margin:.5rem 0}
+.ar-jobs{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1rem;max-width:none}
+.ar-jobs a{display:block;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;text-decoration:none;color:var(--ink)}
+.ar-jobs img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.ar-jobs b{display:block;padding:.6rem .8rem 0;font-family:var(--display);color:var(--slate)}
+.ar-jobs span{display:block;padding:.2rem .8rem .8rem;font-size:.95rem}
+.ar-near,.ar-az{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem;max-width:none}
+.ar-near a,.ar-az a{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;text-decoration:none;font-weight:600}
+.ar-towns{list-style:none;padding:0;columns:2 14rem;column-gap:2rem;max-width:none}
+.ar-towns li{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--line);padding:.4rem 0;margin:0;break-inside:avoid}
+.ar-towns span{color:var(--soft);white-space:nowrap}
+.ar-counties{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));gap:1rem;max-width:none}
+.ar-counties a{display:block;background:var(--slate);color:#fff;border-radius:8px;padding:1.1rem 1.2rem;text-decoration:none}
+.ar-counties b{display:block;font:800 1.4rem var(--display)}
+.ar-counties span{color:#CFE0FA}
+.ar-steps{padding-left:1.4rem}
+.ar-steps li{margin:.6rem 0}
+.ar-seasons{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1rem;max-width:40rem}
+.ar-seasons section{background:#fff;border:1px solid var(--line);border-radius:8px;padding:1rem 1.1rem}
+.ar-seasons ul{margin:0;padding-left:1.1rem}
+.ar-form{background:#fff;border:1px solid var(--line);border-radius:10px;padding:1.2rem;margin:0 0 1.5rem;max-width:40rem}
+.ar-form label{display:block;font-weight:600;color:var(--slate);margin:0 0 .8rem;flex:1 1 14rem}
+.ar-form input,.ar-form select{display:block;width:100%;margin-top:.3rem;min-height:2.9rem;border:1px solid #9FB0C8;border-radius:6px;padding:.5rem .7rem;font:inherit;background:#fff;color:var(--ink)}
+.ar-form input:focus-visible,.ar-form select:focus-visible{outline:3px solid var(--blue);outline-offset:1px}
+.ar-row{display:flex;flex-wrap:wrap;gap:0 1rem}
+.ar-trap{position:absolute;left:-9999px}
+.ar-status{font-weight:700;margin:.6rem 0 0}
+.ar-status.ok{color:#135C3D}
+.ar-status.err{color:#7A1F14}
+.ar-cta{background:var(--slate);color:#fff}
+.ar-cta .in{width:min(46rem,100% - 2.5rem);margin:0 auto;padding:1.6rem 0;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem}
+.ar-cta-t{flex:1 1 100%;margin:0;font:700 1.2rem var(--display)}
+.ar-cta .ar-link{color:#fff}
+
+/* v70 */
+.ar-main .btn,.ar-cta .btn{margin:.3rem 1.2rem .6rem 0}
+.ar-jobs img{height:auto}
+.ar-main{width:min(52rem,100% - 2.5rem)}
+.ar-crumbs .in,.ar-cta .in{width:min(52rem,100% - 2.5rem)}

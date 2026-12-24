@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roof guide: colors, parts and steps | R.D. Sulzberger Roofing</title>
+<meta name="description" content="See 15 shingle colors on a house, learn the parts of a roof, and watch how a new roof goes on step by step. Plus what hail, wind and tornadoes do to a roof.">
+<meta name="theme-color" content="#0E2A5A">
+<meta property="og:title" content="Roof guide | R.D. Sulzberger Roofing">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rdsulzbergerroofing.com/roof-guide">
+<meta property="og:image" content="https://rdsulzbergerroofing.com/images/share.jpg">
+<link rel="canonical" href="https://rdsulzbergerroofing.com/roof-guide">
+<link rel="icon" href="/images/favicon-rd.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="preload" href="/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css">
+<link rel="stylesheet" href="/css/guide.css">
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body class="guidepage">
+<a class="skip" href="#main">Skip to content</a>
+<header class="hd">
+  <div class="wrap hd-in">
+    <a class="brand" href="/"><img src="/images/logo-rd.svg" width="56" height="48" alt=""><span><b>R.D. Sulzberger Roofing</b><small>Peotone, Illinois, since 1972</small></span></a>
+    <nav class="hd-nav" aria-label="Main"><a href="/#services">Services</a><a href="/#work">Recent work</a><a href="/areas/">Service area</a><a href="/roof-guide">Roof guide</a><a href="/#contact">Contact</a></nav>
+    <a class="hd-tel" href="tel:+17082589553">(708) 258-9553</a>
+    <a class="btn hd-cta" href="/#estimate">Free estimate</a>
+    <details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="/#services">Services</a><a href="/#work">Recent work</a><a href="/areas/">Service area</a><a href="/roof-guide">Roof guide</a><a href="/#contact">Contact</a><a href="tel:+17082589553">Call (708) 258-9553</a></nav></details>
+  </div>
+</header>
+<main id="main">
+<section class="g-top"><div class="wrap"><h1>Roof guide</h1><p>Three tools to help you choose, ask better questions and read an estimate with confidence.</p>
+<nav aria-label="On this page"><a href="#visualizer">Shingle colors</a><a href="#anatomy">Parts of a roof</a><a href="#process">How a roof goes on</a><a href="#storms">Storm damage</a></nav></div></section>
+<section class="section section--tint" id="visualizer">
+    <div class="wrap">
+      <h2>See shingle colors on a house</h2>
+      <p class="intro">Tap a color to see it on this house, or add a photo of your own home below the colors.</p>
+      <div class="viz" id="viz">
+        <div class="viz__main">
+          <div class="viz__cv" id="viz-cvwrap"><canvas id="viz-canvas" width="1400" height="1050" role="img" aria-label="Photo of a house with a new roof. Pick a color to see a different one."></canvas></div>
+          <p class="viz__cap" id="viz-cap"></p>
+          <p class="viz__status" id="viz-status" role="status" aria-live="polite"></p>
+          <div class="viz__bar">
+            <div class="seg" role="group" aria-label="View">
+              <button type="button" id="viz-before" aria-pressed="false">Original</button>
+              <button type="button" id="viz-after" aria-pressed="true">New color</button>
+            </div>
+            <button type="button" class="btn btn--line btn--sm" id="viz-save">Save picture</button>
+          </div>
+        </div>
+        <div class="viz__side">
+          <div class="viz__group">
+            <h3>Pick a color</h3>
+            <div class="viz__swatches" id="viz-swatches" role="group" aria-label="Shingle color"></div>
+            <div class="viz__info" id="viz-info" aria-live="polite"></div>
+          </div>
+          <canvas class="viz__close" id="viz-close" width="720" height="300" hidden aria-hidden="true"></canvas>
+          <button type="button" class="btn btn--slate" id="viz-ask">Get an estimate with this color</button>
+          <details class="viz__own" id="viz-own">
+            <summary>Try it on your own house</summary>
+            <div class="viz__ownbody">
+              <p class="viz__tip">Add a photo of your house or building, trace the roof, then pick a color. Your photo stays on your device and is never uploaded.</p>
+              <button type="button" class="viz__drop" id="viz-upload">
+                <b>Your house or building</b>
+                <span class="t-hover">Drop a photo here, or click to choose one</span>
+                <span class="t-touch">Tap to choose a photo</span>
+              </button>
+              <input type="file" id="viz-file" accept="image/*" hidden>
+              <div class="viz__btns" role="group" aria-label="Roof outline">
+                <button type="button" class="btn btn--line btn--sm" id="viz-add">Add roof section</button>
+                <button type="button" class="btn btn--line btn--sm" id="viz-edit">Edit points</button>
+                <button type="button" class="btn btn--line btn--sm" id="viz-undo">Undo</button>
+                <button type="button" class="btn btn--line btn--sm" id="viz-clear">Clear</button>
+              </div>
+              <p class="viz__tip">No photo of your house handy? Open your address in Google Maps, switch to Street View, take a screenshot and upload that.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+      <p class="viz__note">Colors on a screen are approximate, and the light in a photo changes how they look. Available colors depend on the shingle line and the area, so ask to see real samples. This color preview is not an Owens Corning tool.</p>
+    </div>
+  </section>
+<section class="section section--alt" id="anatomy" aria-labelledby="an-h">
+    <div class="wrap">
+      <h2 id="an-h">Know the parts of your roof</h2>
+      <p class="intro">Tap a number to see what each part does and what to look for. Knowing the names makes an estimate easier to read.</p>
+      <div class="an" id="an">
+        <div class="an__main">
+          <div class="an__tabs" role="group" aria-label="Picture">
+            <button type="button" class="an__tab" data-view="roof" aria-pressed="true">The whole roof</button>
+            <button type="button" class="an__tab" data-view="layers" aria-pressed="false">Under the shingles</button>
+          </div>
+          <div class="an__stage" data-view="roof">
+          <div class="an__zoom">
+            <img src="images/anatomy-roof.jpg" width="1600" height="1067" loading="lazy" decoding="async" alt="3D illustration of a brick house with a charcoal shingle roof, a front gable, a chimney and a plumbing vent. Numbered points mark each part of the roof.">
+          <button type="button" class="an__pin" data-k="ridge" style="left:41.46%;top:25.20%" aria-pressed="false" aria-label="1, Ridge">1</button>
+          <button type="button" class="an__pin" data-k="hip" style="left:30.17%;top:48.06%" aria-pressed="false" aria-label="2, Hip">2</button>
+          <button type="button" class="an__pin" data-k="valley" style="left:37.79%;top:50.31%" aria-pressed="false" aria-label="3, Valley">3</button>
+          <button type="button" class="an__pin" data-k="field" style="left:25.37%;top:43.06%" aria-pressed="false" aria-label="4, Field of the roof">4</button>
+          <button type="button" class="an__pin" data-k="vent" style="left:48.51%;top:25.53%" aria-pressed="false" aria-label="5, Vent pipe">5</button>
+          <button type="button" class="an__pin" data-k="chimney" style="left:54.73%;top:19.10%" aria-pressed="false" aria-label="6, Chimney">6</button>
+          <button type="button" class="an__pin" data-k="flashing" style="left:52.30%;top:32.51%" aria-pressed="false" aria-label="7, Flashing">7</button>
+          <button type="button" class="an__pin" data-k="gable" style="left:54.00%;top:56.50%" aria-pressed="false" aria-label="8, Gable">8</button>
+          <button type="button" class="an__pin" data-k="rake" style="left:45.70%;top:63.20%" aria-pressed="false" aria-label="9, Rake">9</button>
+          <button type="button" class="an__pin" data-k="eaves" style="left:65.90%;top:48.88%" aria-pressed="false" aria-label="10, Eaves">10</button>
+          <button type="button" class="an__pin" data-k="dripedge" style="left:38.87%;top:68.03%" aria-pressed="false" aria-label="11, Drip edge">11</button>
+          <button type="button" class="an__pin" data-k="fascia" style="left:18.39%;top:58.20%" aria-pressed="false" aria-label="12, Fascia">12</button>
+          <button type="button" class="an__pin" data-k="soffit" style="left:12.85%;top:50.82%" aria-pressed="false" aria-label="13, Soffit">13</button>
+          <button type="button" class="an__pin" data-k="gutter" style="left:74.03%;top:46.65%" aria-pressed="false" aria-label="14, Gutter">14</button>
+          <button type="button" class="an__pin" data-k="downspout" style="left:40.51%;top:75.62%" aria-pressed="false" aria-label="15, Downspout">15</button>
+          <button type="button" class="an__pin" data-k="shingles" style="left:65.08%;top:38.81%" aria-pressed="false" aria-label="16, Shingles">16</button>
+          </div>
+          </div>
+          <div class="an__stage" data-view="layers" hidden>
+          <div class="an__zoom">
+            <img src="images/anatomy-layers.jpg" width="1400" height="933" loading="lazy" decoding="async" alt="Close-up 3D illustration of a roof cut open to show the shingles, the underlayment, the plywood deck and the rafters. Numbered points mark each layer.">
+          <button type="button" class="an__pin" data-k="shingles" style="left:65.92%;top:41.12%" aria-pressed="false" aria-label="16, Shingles">16</button>
+          <button type="button" class="an__pin" data-k="underlayment" style="left:64.72%;top:58.77%" aria-pressed="false" aria-label="17, Underlayment">17</button>
+          <button type="button" class="an__pin" data-k="deck" style="left:60.98%;top:50.96%" aria-pressed="false" aria-label="18, Deck (sheathing)">18</button>
+          <button type="button" class="an__pin" data-k="rafters" style="left:48.91%;top:36.53%" aria-pressed="false" aria-label="19, Rafters">19</button>
+          </div>
+          </div>
+          <div class="an__card" id="an-card" aria-live="polite">
+        <div class="an__d" data-k="ridge" hidden><h3><span class="an__n" aria-hidden="true">1</span> Ridge</h3><p>The peak along the top of the roof, where two slopes meet. Ridge cap shingles cover it.</p><p class="an__look"><b>What to look for:</b> Cracked, lifted or missing cap shingles.</p></div>
+        <div class="an__d" data-k="hip" hidden><h3><span class="an__n" aria-hidden="true">2</span> Hip</h3><p>A sloped ridge where two roof slopes meet at an outside corner. Cap shingles cover it, like the main ridge.</p><p class="an__look"><b>What to look for:</b> Loose or missing cap shingles and exposed nails.</p></div>
+        <div class="an__d" data-k="valley" hidden><h3><span class="an__n" aria-hidden="true">3</span> Valley</h3><p>The low fold where two slopes meet. Water from both slopes runs down it, so it often carries more water than other parts of the roof.</p><p class="an__look"><b>What to look for:</b> Worn lining, leaves and debris piled up, and nails or sealant near the center line.</p></div>
+        <div class="an__d" data-k="field" hidden><h3><span class="an__n" aria-hidden="true">4</span> Field of the roof</h3><p>The open area of shingles between the edges, hips and valleys. Most of your roof is field.</p><p class="an__look"><b>What to look for:</b> Curling, cracked or missing shingles, and loose granules in the gutters.</p></div>
+        <div class="an__d" data-k="vent" hidden><h3><span class="an__n" aria-hidden="true">5</span> Vent pipe</h3><p>A plumbing vent pipe that comes up through the roof. A rubber or metal boot seals around it.</p><p class="an__look"><b>What to look for:</b> A cracked boot is a common small leak.</p></div>
+        <div class="an__d" data-k="chimney" hidden><h3><span class="an__n" aria-hidden="true">6</span> Chimney</h3><p>A brick or metal stack that carries smoke out of the house. Water can get in at the cap, at the mortar joints and where it meets the roof.</p><p class="an__look"><b>What to look for:</b> Crumbling mortar, a cracked crown and gaps around the base.</p></div>
+        <div class="an__d" data-k="flashing" hidden><h3><span class="an__n" aria-hidden="true">7</span> Flashing</h3><p>Metal that seals the joints where the roof meets a chimney, wall, vent or valley, so water runs over the joint instead of into it.</p><p class="an__look"><b>What to look for:</b> Rust, bent metal, gaps and old sealant.</p></div>
+        <div class="an__d" data-k="gable" hidden><h3><span class="an__n" aria-hidden="true">8</span> Gable</h3><p>The triangle of wall under the peak, at the end of a sloped roof.</p><p class="an__look"><b>What to look for:</b> Siding and trim in good shape, and the vents in the gable.</p></div>
+        <div class="an__d" data-k="rake" hidden><h3><span class="an__n" aria-hidden="true">9</span> Rake</h3><p>The sloped edge of the roof along a gable end. A rake board trims it.</p><p class="an__look"><b>What to look for:</b> Soft or peeling rake boards, and shingles that hang over unevenly.</p></div>
+        <div class="an__d" data-k="eaves" hidden><h3><span class="an__n" aria-hidden="true">10</span> Eaves</h3><p>The lower edge of the roof, where it overhangs the wall. The overhang helps keep rain off the walls.</p><p class="an__look"><b>What to look for:</b> Shingles that sag or curl at the edge, and stained boards under the overhang.</p></div>
+        <div class="an__d" data-k="dripedge" hidden><h3><span class="an__n" aria-hidden="true">11</span> Drip edge</h3><p>A thin metal strip along the roof edge. It guides water into the gutter and keeps it from getting under the shingles.</p><p class="an__look"><b>What to look for:</b> Missing drip edge, or rust along the edge.</p></div>
+        <div class="an__d" data-k="fascia" hidden><h3><span class="an__n" aria-hidden="true">12</span> Fascia</h3><p>The board along the eaves. The gutters are fastened to it.</p><p class="an__look"><b>What to look for:</b> Rot, peeling paint, and gutters pulling away.</p></div>
+        <div class="an__d" data-k="soffit" hidden><h3><span class="an__n" aria-hidden="true">13</span> Soffit</h3><p>The underside of the overhang. Many have small vents that let air into the attic. You look up at it from the ground, so it is hidden in this picture.</p><p class="an__look"><b>What to look for:</b> Stains, holes and blocked vents.</p></div>
+        <div class="an__d" data-k="gutter" hidden><h3><span class="an__n" aria-hidden="true">14</span> Gutter</h3><p>Catches water from the roof and carries it to the downspouts.</p><p class="an__look"><b>What to look for:</b> Sagging, clogged or leaking sections.</p></div>
+        <div class="an__d" data-k="downspout" hidden><h3><span class="an__n" aria-hidden="true">15</span> Downspout</h3><p>The pipe that brings gutter water down. It should end a few feet from the house.</p><p class="an__look"><b>What to look for:</b> Loose straps, clogs, and water pooling near the foundation.</p></div>
+        <div class="an__d" data-k="shingles" hidden><h3><span class="an__n" aria-hidden="true">16</span> Shingles</h3><p>The top layer you see. The granules shed water and shield the asphalt from the sun.</p><p class="an__look"><b>What to look for:</b> Bald spots where the granules have worn off.</p></div>
+        <div class="an__d" data-k="underlayment" hidden><h3><span class="an__n" aria-hidden="true">17</span> Underlayment</h3><p>A water-resistant layer over the deck, in case wind-driven rain gets past the shingles.</p><p class="an__look"><b>What to look for:</b> Ask what kind goes on your roof, and whether the eaves and valleys get a self-sealing layer.</p></div>
+        <div class="an__d" data-k="deck" hidden><h3><span class="an__n" aria-hidden="true">18</span> Deck (sheathing)</h3><p>Sheets of plywood or OSB nailed to the rafters. The shingles are nailed into it.</p><p class="an__look"><b>What to look for:</b> Soft, wet or damaged spots. Those should be replaced before new shingles go on.</p></div>
+        <div class="an__d" data-k="rafters" hidden><h3><span class="an__n" aria-hidden="true">19</span> Rafters</h3><p>The sloped framing boards that carry the deck and everything on top of it. They are usually spaced 16 or 24 inches apart.</p><p class="an__look"><b>What to look for:</b> From the attic: sagging, cracks or wet wood.</p></div>
+          </div>
+          <p class="an__cap">3D illustration of a typical house, not an actual job. Names and details change with the style of roof and with local code.</p>
+        </div>
+        <nav class="an__list" aria-label="Parts of a roof">
+        <p class="an__gh" id="an-g0">On the roof</p>
+        <ul class="an__ul" aria-labelledby="an-g0">
+          <li><button type="button" class="an__item" data-k="ridge" data-view="roof" aria-pressed="false"><span class="an__n" aria-hidden="true">1</span><span>Ridge</span></button></li>
+          <li><button type="button" class="an__item" data-k="hip" data-view="roof" aria-pressed="false"><span class="an__n" aria-hidden="true">2</span><span>Hip</span></button></li>
+          <li><button type="button" class="an__item" data-k="valley" data-view="roof" aria-pressed="false"><span class="an__n" aria-hidden="true">3</span><span>Valley</span></button></li>
+          <li><button type="button" class="an__item" data-k="field" data-view="roof" aria-pressed="false"><span class="an__n" aria-hidden="true">4</span><span>Field of the roof</span></button></li>
+          <li><button type="button" class="an__item" data-k="vent" data-view="roof" aria-pressed="false"><span class="an__n" aria-hidden="true">5</span><span>Vent pipe</span></button></li>
+          <li><button type="button" class="an__item" data-k="chimney" data-view="roof" aria-pressed="false"><span class="an__n" aria-hidden="true">6</span><span>Chimney</span></button></li>
+          <li><button type="button" class="an__item" data-k="flashing" data-view="roof" aria-pressed="false"><span class="an__n" aria-hidden="true">7</span><span>Flashing</span></button></li>
+        </ul>
+        <p class="an__gh" id="an-g1">Edges and walls</p>
+        <ul class="an__ul" aria-labelledby="an-g1">
+          <li><button type="button" class="an__item" data-k="gable" data-view="roof" aria-pressed="false"><span class="an__n" aria-hidden="true">8</span><span>Gable</span></button></li>
+          <li><button type="button" class="an__item" data-k="rake" data-view="roof" aria-pressed="false"><span class="an__n" aria-hidden="true">9</span><span>Rake</span></button></li>
+          <li><button type="button" class="an__item" data-k="eaves" data-view="roof" aria-pressed="false"><span class="an__n" aria-hidden="true">10</span><span>Eaves</span></button></li>
+          <li><button type="button" class="an__item" data-k="dripedge" data-view="roof" aria-pressed="false"><span class="an__n" aria-hidden="true">11</span><span>Drip edge</span></button></li>
+          <li><button type="button" class="an__item" data-k="fascia" data-view="roof" aria-pressed="false"><span class="an__n" aria-hidden="true">12</span><span>Fascia</span></button></li>
+          <li><button type="button" class="an__item" data-k="soffit" data-view="roof" aria-pressed="false"><span class="an__n" aria-hidden="true">13</span><span>Soffit</span></button></li>
+          <li><button type="button" class="an__item" data-k="gutter" data-view="roof" aria-pressed="false"><span class="an__n" aria-hidden="true">14</span><span>Gutter</span></button></li>
+          <li><button type="button" class="an__item" data-k="downspout" data-view="roof" aria-pressed="false"><span class="an__n" aria-hidden="true">15</span><span>Downspout</span></button></li>
+        </ul>
+        <p class="an__gh" id="an-g2">Under the shingles</p>
+        <ul class="an__ul" aria-labelledby="an-g2">
+          <li><button type="button" class="an__item" data-k="shingles" data-view="layers" aria-pressed="false"><span class="an__n" aria-hidden="true">16</span><span>Shingles</span></button></li>
+          <li><button type="button" class="an__item" data-k="underlayment" data-view="layers" aria-pressed="false"><span class="an__n" aria-hidden="true">17</span><span>Underlayment</span></button></li>
+          <li><button type="button" class="an__item" data-k="deck" data-view="layers" aria-pressed="false"><span class="an__n" aria-hidden="true">18</span><span>Deck (sheathing)</span></button></li>
+          <li><button type="button" class="an__item" data-k="rafters" data-view="layers" aria-pressed="false"><span class="an__n" aria-hidden="true">19</span><span>Rafters</span></button></li>
+        </ul>
+        </nav>
+      </div>
+      
+    </div>
+  </section>
+<section class="section" id="process" aria-labelledby="process-h">
+    <div class="wrap">
+      <h2 id="process-h">How a roof goes on</h2>
+      <p class="intro">Pick the type of job and follow the steps. Or see what hail, wind and tornadoes do to a roof.</p>
+      <div class="pmode" role="group" aria-label="What to show">
+        <button type="button" class="pmode__b" data-mode="install" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12 12 4l9 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 10v9h12v-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg><span>Installing a roof</span></button>
+        <button type="button" class="pmode__b" data-mode="storm" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 15a4 4 0 0 1-.6-7.96A5.5 5.5 0 0 1 17 8a3.5 3.5 0 0 1 .5 7z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m12 15-2 4h3l-2 4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Storm damage: hail, wind, tornado</span></button>
+      </div>
+      <div class="pmode__panel" data-mode="install">
+        <div class="process">
+          <div class="process__vis">
+            <div class="storm-tabs" id="proc-tabs" role="group" aria-label="Type of job"></div>
+            <div class="scene scene--proc" data-scene="proc"></div>
+            <p class="storm__cap">Illustration of a typical asphalt shingle roof. The steps and their order can change with the roof, the shingle maker&rsquo;s instructions and local code.</p>
+          </div>
+          <ol class="steps" id="proc-steps" aria-label="Installation steps"></ol>
+        </div>
+      </div>
+      <div class="pmode__panel pmode__panel--storm" data-mode="storm" id="storms">
+        <div class="pmode__head">
+          <p class="pmode__k">When a storm hits</p>
+          <h3 class="pmode__h">Storm damage</h3>
+          <p class="pmode__p">Hail, wind and tornadoes hurt a roof in different ways. Pick one for an example and what to do first.</p>
+        </div>
+        <div class="storm">
+          <div class="storm__vis">
+            <div class="storm-tabs" id="storm-tabs" role="tablist" aria-label="Type of storm damage"></div>
+            <div class="scene scene--storm" data-scene="storm"></div>
+            <p class="storm__cap">Illustration of a typical asphalt shingle roof. Real damage looks different on every roof.</p>
+          </div>
+          <div class="storm__info" id="storm-info" role="tabpanel"></div>
+        </div>
+      </div>
+      <div class="care">
+        <details class="acc">
+          <summary>Taking care of your roof</summary>
+          <div class="tips">
+            <div class="tip"><h4>Look twice a year</h4><p>Walk around the house in spring and fall, and after every big storm. From the ground, look for missing, curled or cracked shingles.</p></div>
+            <div class="tip"><h4>Keep gutters clear</h4><p>Clean gutters and downspouts at least twice a year, more if trees are close. Clogs back water up under the edge of the roof.</p></div>
+            <div class="tip"><h4>Trim the trees</h4><p>Cut back branches that touch or hang over the roof. They scrape shingles and drop debris.</p></div>
+            <div class="tip"><h4>Check the attic</h4><p>Look for daylight, damp or stained wood and wet insulation. Balanced ventilation and enough insulation help limit ice dams in winter.</p></div>
+            <div class="tip"><h4>Stay off the roof</h4><p>Walking on shingles can damage them, and falls are a real risk. Use binoculars and leave the climbing to a roofer.</p></div>
+            <div class="tip"><h4>Keep records</h4><p>Save photos, invoices and warranty papers. Photos of your roof before a storm make a before-and-after comparison easy.</p></div>
+          </div>
+        </details>
+        <details class="acc">
+          <summary>Hiring a roofer after a storm</summary>
+          <div class="hire">
+            <ul>
+              <li>In Illinois, roofing contractors must be licensed by the state, and the license number goes on the contract. Look it up on the IDFPR license lookup before you sign.</li>
+              <li>Get a written estimate and compare it with at least two others.</li>
+              <li>Ask for proof of liability insurance.</li>
+              <li>Be careful with anyone who knocks on your door and pushes you to sign right away.</li>
+            </ul>
+            
+          </div>
+        </details>
+        <p class="fine">General information only. It does not replace an inspection or advice from your insurance company.</p>
+      </div>
+    </div>
+  </section>
+<section class="g-end"><div class="wrap"><h2>Free written estimates</h2><p>Get the price, materials and schedule for your roof on paper.</p><a class="btn" href="/#estimate">Get a free estimate</a> <a class="g-tel" href="tel:+17082589553">Call (708) 258-9553</a></div></section>
+</main>
+<footer class="ft">
+  <div class="wrap ft-in">
+    <div>
+      <p class="ft-name">R.D. Sulzberger Roofing Inc.</p>
+      <p>Family owned since 1972.<br>Licensed and insured in Illinois.<br>Owens Corning Preferred Contractor.</p>
+    </div>
+    <div>
+      <p><a href="tel:+17082589553">(708) 258-9553</a><br><a href="mailto:sulzberger99@yahoo.com">sulzberger99@yahoo.com</a><br><a href="https://www.instagram.com/rdsulzberger.roofing/" target="_blank" rel="noopener">@rdsulzberger.roofing</a></p>
+      <p>28345 S 88th Ave, Peotone, IL 60468<br>Monday to Sunday, 7 a.m. to 5 p.m.</p>
+    </div>
+    <nav aria-label="More pages"><a href="/areas/">Towns served</a><a href="/insurance-claims">Storm damage and insurance</a><a href="/roof-care">Roof care reminders</a><a href="/roof-guide">Roof guide</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Use</a></nav>
+  </div>
+  <p class="wrap ft-legal">© <span data-year>2026</span> R.D. Sulzberger Roofing Inc. Owens Corning and its color names are trademarks of Owens Corning.</p>
+</footer>
+<nav class="bar" aria-label="Quick contact"><a href="tel:+17082589553">Call</a><a class="btn" href="/#estimate">Free estimate</a></nav>
+
+<script src="/js/site.js"></script>
+<script src="/js/land.js"></script>
+<script src="/js/guide.js"></script>
+</body>
+</html>

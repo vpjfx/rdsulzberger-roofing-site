@@ -1,0 +1,145 @@
+/* Home page only. */
+.home h1,.home h2,.home h3{color:var(--ink);margin:0;text-wrap:balance}
+.home h1{font-weight:900;font-size:clamp(2.3rem,4.9vw,3.95rem);line-height:1;letter-spacing:-.012em;text-transform:uppercase}
+.home h2{font-weight:900;font-size:clamp(1.7rem,3.1vw,2.5rem);line-height:1.06;letter-spacing:-.005em;text-transform:uppercase}
+.home h3{font-weight:800;font-size:1.5rem;line-height:1.2;letter-spacing:-.01em}
+.home main p{margin:0;max-width:62ch}
+.home main a:not(.btn){color:var(--ink);font-weight:600;text-underline-offset:.2em}
+.sec{padding:clamp(3.8rem,8vw,6.5rem) 0}
+.home main .lead{font-size:1.1875rem;color:var(--soft);margin-top:.9rem!important}
+
+/* hero: a finished house under the roof line of the logo, standing on the facts band */
+.hero{background:var(--sky);overflow:hidden}
+.hero-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.06fr);gap:clamp(2rem,5vw,4.5rem);align-items:end}
+.hero-t{align-self:center;padding:3.5rem 0}
+.hero-t .home main .lead{font-size:1.25rem;margin-top:1.3rem!important;max-width:34ch}
+.go{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.6rem;margin-top:2rem}
+.home main .tel{color:var(--ink);font-weight:800;font-size:1.125rem;white-space:nowrap}
+.house{position:relative;margin:3.2rem 1.2rem 0 0}
+.house img{display:block;width:100%;height:auto;aspect-ratio:8/7;object-fit:cover;object-position:46% 50%;clip-path:polygon(0 28.5%,50% 0,100% 28.5%,100% 100%,0 100%)}
+.house svg{position:absolute;left:-4%;top:-3.2%;width:108%;height:auto;overflow:visible;pointer-events:none}
+.house figcaption{position:absolute;left:0;bottom:0;background:var(--navy);color:#fff;font-size:.9rem;padding:.45rem .8rem}
+.facts{background:var(--navy);color:#fff}
+.facts ul{list-style:none;margin:0 auto;padding:1.35rem 0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem;font-weight:700;font-size:1.0625rem}
+
+.svc{display:grid;grid-template-columns:1.25fr 1fr;gap:2.4rem clamp(2rem,4vw,3.5rem);margin-top:2.6rem}
+.svc img{display:block;width:100%;object-fit:cover;border-radius:3px}
+.svc-a{grid-row:span 2;display:flex;flex-direction:column}
+.svc-a img{flex:1;min-height:20rem;height:0;object-position:50% 70%}
+.svc article>div{padding-top:1.1rem}
+.home main .svc p{margin-top:.45rem;color:var(--soft)}
+.svc-b{display:grid;grid-template-columns:13rem 1fr;gap:1.4rem;align-items:start}
+.svc-b img{aspect-ratio:1;height:auto}
+.svc .svc-b>div{padding-top:0}
+.storm{margin-top:3rem;border-top:3px solid var(--navy);padding-top:1.4rem;display:grid;grid-template-columns:1fr 1.6fr;gap:.6rem 3rem}
+
+.work{background:var(--sky)}
+.job{margin-top:3rem}
+.job-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:.3rem 2rem;margin-bottom:1rem}
+.home main .job-h p{color:var(--soft);margin-top:.25rem}
+.shots{display:grid;grid-template-columns:1fr 1fr 1.7fr;gap:.6rem;list-style:none;margin:0;padding:0}
+.shots button{position:relative;display:block;width:100%;height:clamp(9rem,25vw,20rem);padding:0;border:0;background:var(--line);cursor:zoom-in;overflow:hidden;border-radius:3px}
+.shots img{width:100%;height:100%;object-fit:cover;display:block}
+.shots span{position:absolute;left:0;bottom:0;background:var(--navy);color:#fff;font:700 .95rem/1 "Figtree",Arial,sans-serif;padding:.55rem .75rem}
+.shots .is-after span{background:var(--red)}
+.link{background:none;border:0;padding:.4rem 0;font:700 1.0625rem/1.4 "Figtree",Arial,sans-serif;color:var(--ink);text-decoration:underline;text-underline-offset:.25em;cursor:pointer}
+
+.steps{list-style:none;counter-reset:s;margin:2.8rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem}
+.steps li{counter-increment:s;border-top:3px solid var(--navy);padding-top:1.1rem}
+.steps li::before{content:counter(s);display:block;font-weight:800;font-size:2.4rem;line-height:1;color:var(--red);margin-bottom:.7rem}
+.home main .steps p{margin-top:.45rem;color:var(--soft)}
+
+
+/* 360 house: real shingles, drag to turn */
+.spin{background:var(--sky);overflow:hidden}
+.spin-h{display:grid;grid-template-columns:1.1fr 1fr;gap:.4rem 3rem;align-items:end}
+.view{position:relative;margin:1.4rem auto 0;max-width:72rem;aspect-ratio:16/10;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.view:active{cursor:grabbing}
+.view:focus-visible{outline:3px solid var(--royal);outline-offset:-3px}
+.view canvas,.view img{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+.view canvas{opacity:0;transition:opacity .4s}.view.on canvas{opacity:1}
+.spin-c{display:grid;grid-template-columns:auto 1fr auto;gap:1rem 2.4rem;align-items:center;margin-top:1.2rem}
+.turn{display:flex;gap:.5rem}
+.turn button{min-width:3rem;height:3rem;border:2px solid var(--ink);border-radius:4px;background:#fff;color:var(--ink);font:800 1rem/1 "Figtree",Arial,sans-serif;padding:0 .9rem;cursor:pointer}
+.turn svg{display:block;width:1.35rem;height:1.35rem;margin:auto}
+.cols{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem}
+.cols button{width:3rem;height:3rem;border:3px solid #fff;outline:1px solid #8093B0;border-radius:4px;cursor:pointer;padding:0}
+.cols button[aria-pressed=true]{outline:3px solid var(--ink)}
+.home main .cols p{font-weight:800;margin-left:.5rem;min-width:9rem}
+.home main .spin-n{font-size:.95rem;color:var(--soft);margin-top:1rem;max-width:none}
+.own{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4.5rem);margin-top:3.2rem;align-items:stretch}
+.drop{display:grid;place-content:center;justify-items:center;text-align:center;gap:.35rem;min-height:15rem;padding:1.6rem;border:3px dashed #6E7F99;border-radius:4px;background:#fff;color:var(--ink);cursor:pointer}
+.drop:hover,.drop.over{border-color:var(--red);background:#FFF7F8}
+.drop:focus-within{outline:3px solid var(--royal);outline-offset:3px}
+.drop svg{width:3.4rem;height:3.4rem}
+.drop b{font-size:1.3rem;font-weight:800}
+.drop span{color:var(--soft);max-width:34ch}
+.drop input{position:absolute;opacity:0;width:1px!important;min-height:0;height:1px;padding:0}
+.guide ul,.area ul{list-style:none;margin:0;padding:0}
+.area ul{margin-top:1.6rem}
+.guide li{border-top:1px solid #AEBBCD;padding:.9rem 0}
+.guide li a{font-size:1.125rem}
+.guide li span{display:block;color:var(--soft)}
+
+.area-in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:start}
+.find{display:grid;grid-template-columns:1fr auto;gap:.5rem .6rem}
+.find label{grid-column:1/-1;font-weight:700;color:var(--ink);font-size:1.125rem}
+.find button{background:var(--navy);padding:.8rem 1.5rem}.find button:hover{background:var(--royal)}
+.find p{grid-column:1/-1;min-height:1.6em}
+.area ul{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.home main .area li a{text-decoration:none}.home main .area li a:hover b{text-decoration:underline}
+.area li a{display:block;border-top:3px solid var(--navy);padding-top:.7rem}
+.area li span{display:block;color:var(--soft);font-weight:450}
+
+.home input,.home select,.home textarea{width:100%;min-height:3.2rem;border:1px solid #8093B0;border-radius:4px;background:#fff;color:var(--ink);font:450 1.0625rem/1.4 "Figtree",Arial,sans-serif;padding:.75rem .85rem}
+.home textarea{min-height:6.5rem;resize:vertical;display:block}
+.contact{background:var(--navy);color:#DCE6F5}
+.contact-in{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:start}
+.card{background:#fff;color:var(--ink);padding:clamp(1.4rem,3.4vw,2.6rem);border-radius:4px}
+.card form{margin-top:1.6rem;display:grid;grid-template-columns:1fr 1fr;gap:1.1rem 1.1rem}
+.card label{font-weight:700;color:var(--ink);display:grid;gap:.4rem;align-content:start}
+.card label small{font-weight:450;color:var(--soft);font-size:1rem}
+.full{grid-column:1/-1}
+.trap{position:absolute;left:-9999px}
+.note{font-size:.95rem;color:var(--soft)}
+.status{font-weight:700}.status:empty{display:none}.status.ok{color:#0F5A38}.status.err{color:#A60D26}
+.home .contact h2.inv{color:#fff}
+.home .contact .card a{color:var(--ink)}
+.home .contact .info a{color:#fff}
+.info dl{margin:1.6rem 0 0}
+.info dt{font-size:1rem;color:#B9CAE6}
+.info dd{margin:0 0 1.1rem;color:#fff;font-weight:700;font-size:1.1875rem;line-height:1.4}
+.home main .info .novisit{border-left:4px solid var(--red);padding-left:1rem;margin:0 0 1.5rem;color:#fff}
+.map{position:relative;background:#17376F;aspect-ratio:16/10;display:grid;place-items:center;border-radius:3px;overflow:hidden}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map button{background:#fff;color:var(--navy);font:700 1.0625rem/1.2 "Figtree",Arial,sans-serif;border:0;border-radius:4px;padding:.95rem 1.4rem;cursor:pointer}
+.map small{position:absolute;bottom:.7rem;left:.9rem;right:.9rem;text-align:center;color:#C9D8F0;font-size:.875rem}
+.info .go{margin-top:1rem}
+
+.lb{border:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#071530;color:#fff}
+.lb[open]{display:grid;grid-template-rows:auto 1fr auto}
+.lb-top{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem 1.2rem;font-weight:700}
+.lb img{width:100%;height:100%;object-fit:contain;min-height:0}
+.lb-pic{min-height:0;padding:0 1rem}
+.lb-bot{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.9rem 1.2rem}
+.lb-bot p{text-align:center;margin:0}
+.lb button{background:#fff;color:var(--navy);border:0;border-radius:4px;font:700 1rem/1 "Figtree",Arial,sans-serif;padding:.85rem 1.1rem;cursor:pointer}
+.lb button:focus-visible{outline-color:#8FB2F2}
+
+@media (max-width:62rem){
+  .hero-in,.svc,.own,.spin-h,.area-in,.contact-in{grid-template-columns:minmax(0,1fr)}
+  .hero-t{padding:2.8rem 0 0}
+  .house{margin:1.8rem .8rem 0;max-width:40rem}
+  .svc-a img{height:auto;aspect-ratio:3/2;min-height:0;flex:none}
+}
+@media (max-width:46rem){
+  .spin-c{grid-template-columns:1fr;gap:1rem}.view{width:calc(100% + 2.5rem);margin-inline:-1.25rem;aspect-ratio:4/3}.view canvas,.view img{object-fit:cover}.spin-c .btn{width:100%}
+  .steps,.storm{grid-template-columns:1fr;gap:1.6rem}.storm{gap:.6rem}
+  .facts ul{display:grid;grid-template-columns:1fr 1fr;gap:.8rem 1.2rem;font-size:1rem;line-height:1.3}
+  .shots{grid-template-columns:1fr 1fr}.shots li:last-child{grid-column:1/-1;order:-1}
+  .shots li:last-child button{height:58vw}
+  .svc-b{grid-template-columns:7rem 1fr;gap:1.1rem}
+  .card form{grid-template-columns:1fr}
+  .area ul{grid-template-columns:1fr}
+  .hero .btn{flex:1 1 100%}
+}
